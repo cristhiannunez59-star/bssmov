@@ -1,0 +1,46 @@
+SET TERM ^ ;
+
+CREATE PROCEDURE InsertarCambioTurno (
+    p_idcambioturno INT,
+    p_usuario INT,
+    p_playero INT
+)
+AS
+DECLARE VARIABLE fechahora TIMESTAMP;
+DECLARE VARIABLE ultimo_idcambioturno INT;
+DECLARE VARIABLE i INT;
+BEGIN
+    -- Establecer la fecha y hora actuales
+    fechahora = CURRENT_TIMESTAMP;
+    i = 1;
+    SELECT MAX(idturno) FROM turno INTO :p_turno;
+    -- Iniciar transacción
+    IN AUTONOMOUS TRANSACTION DO
+    BEGIN
+        -- Insertar en la tabla cambio_turno
+        INSERT INTO cambio_turno (
+            idcambioturno, fechahora, fecha, idusuario, idfuncionario, idestado, fechahorac, idturno
+        )
+        VALUES (
+            :p_idcambioturno, :fechahora, CAST(:fechahora AS DATE), :p_usuario, :p_playero, 1, :fechahora, :p_turno
+        );
+        
+        -- Obtener el último idcambioturno insertado
+        SELECT MAX(idcambioturno) FROM cambio_turno INTO :ultimo_idcambioturno;
+
+        -- Insertar en la tabla lectura_pico
+        WHILE (i <= 24) DO
+        BEGIN
+            INSERT INTO lectura_pico (
+                idlecturapico, idcambioturno, idpico, anterior, actual
+            )
+            VALUES (
+                GEN_ID(GEN_LECTURAPICO_ID, 1), :ultimo_idcambioturno, :i, 0, 0
+            );
+            
+            i = i + 1;
+        END
+    END
+END^
+
+SET TERM ; ^

@@ -1,0 +1,30 @@
+.mesa {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  width: 100px;
+  height: 100px;
+  margin-right: 10px; /* Modifica el valor del margen derecho */
+  margin-bottom: 10px; /* Modifica el valor del margen inferior */
+}
+
+  .mesas-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .mesa:last-child {
+    margin-right: 0;
+  }
+    
+ 
+
+.ocupada {
+    background-color: #F79589; /* Estilo para mesas ocupadas */
+}
+
+.libre {
+    background-color: #E1FFF8; /* Estilo para mesas libres */
+}

@@ -1,0 +1,611 @@
+.grid-container {
+  display: grid;
+  background-color: #D3D3D3;
+  grid-template-rows: 50px 100px 100px 100px 100px 100px 100px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 5px;
+  grid-template-areas:
+    "area0 area0 area0 area0"
+    "area1 area1 area1 area1"
+    "area2 area2 area3 area3"
+    "area2 area2 area3 area3"
+    "area4 area4 area5 area5"
+    "area4 area4 area5 area5"
+  ;
+}
+
+.grid-item1 {
+  background: white;
+  text-align: center;
+  border: blue solid;
+  border-radius: 40px;
+  grid-area: area1;
+}
+
+.grid-item2 {
+  background: white;
+  text-align: center;
+  border: blue solid;
+  border-radius: 30px;
+  max-width: 100%;
+  height: auto;
+  grid-area: area2;
+}
+
+.grid-item3 {
+  background: white;
+  text-align: center;
+  border: blue solid;
+  border-radius: 30px;
+  grid-area: area3;
+}
+
+.grid-item4 {
+  background: white;
+  text-align: center;
+  border: blue solid;
+  border-radius: 30px;
+  grid-area: area4;
+}
+
+.grid-item5 {
+  background: white;
+  text-align: center;
+  border: blue solid;
+  border-radius: 30px;
+  grid-area: area5;
+}
+
+img {
+  object-fit: cover;
+  width: 85%;
+  height: 85%;
+}
+
+.foto1 {
+  padding: 10px;
+  float: right;
+  width: 100px;
+  height: 100px;
+}
+
+.icono {
+
+  width: 57px;
+  height: 57px;
+}
+
+/* fecha*/
+.form-rows {
+
+ text-align-last: center ;
+  font-style: italic;
+  font-size: 15px;
+
+
+}
+.b{
+
+ border-style: none ;
+background-color: transparent;
+}
+
+
+.fecha {
+ 
+  border-color: darkgray;
+  border-radius: 8px;
+ 
+  width: 150px;
+  height: 30px;
+}
+
+.despacho {
+  position: center;
+  color: darkgray;
+}
+
+/*En tu hoja de estilos */
+a:link,
+a:visited,
+a:active {
+  text-decoration: none;
+}
+
+.grup {
+  display: inline;
+  color: rgb(0, 0, 0);
+  font-style: italic;
+  font-family: 'Courier New', Courier, monospace, Geneva, Tahoma, sans-serif, 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+}
+
+.vent {
+  font-style: italic;
+  color: rgb(0, 0, 0);
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+}
+.abast{
+  position: center;
+  color: darkgray;
+  font-size: 12px;
+}
+.fondo {
+  display: none;
+}
+
+.logo {
+  display: none;
+}
+
+/* **********************************Nivel de Tanques *************************************************************************************/
+#content-tank .item-tank {
+  display: inline-block;
+  margin: 20px 0
+}
+
+#content-tank .item-tank .content-tank {
+  position: relative;
+  margin: 5px;
+  display: block;
+  width: 180px;
+  height: 180px;
+  border-bottom: 1px solid #ccc;
+  background: url("../img/bg-pump-item.png") no-repeat;
+  background-size: 100% 100%
+}
+
+#content-tank .item-tank .content-tank .content-grafic {
+  display: block;
+  border-radius: 100%;
+  width: 156px;
+  height: 156px;
+  position: absolute;
+  top: 11px;
+  border: 2px solid #76838f;
+  left: 50%;
+  margin-left: -78px;
+  background: #ccc;
+  overflow: hidden
+}
+
+#content-tank .item-tank .content-tank .content-grafic:after {
+  content: "";
+  z-index: 10000;
+  display: block;
+  border-radius: 100%;
+  width: 156px;
+  height: 156px;
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  margin-left: -78px
+}
+
+#content-tank .item-tank .content-tank .content-grafic .ullage {
+  display: block;
+  width: 100%;
+  background: #e4e4e4
+}
+
+#content-tank .item-tank .content-tank .content-grafic .fuel {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#c68f01', endColorstr='#f0c804', GradientType=0)
+}
+
+#content-tank .item-tank .content-tank .content-grafic .water {
+  display: block;
+  width: 100%;
+  background: #29a7f1;
+  position: absolute;
+  bottom: 0
+}
+
+#content-tank .item-tank .content-tank .alarm {
+  position: absolute;
+  display: none;
+  right: 12px;
+  top: 12px;
+  z-index: 10;
+  padding: 2px 5px;
+  border-radius: 3px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+  color: #fff;
+  font-weight: bold;
+  min-width: 24px
+}
+
+#content-tank .item-tank .content-tank .alarm.warning {
+  display: block;
+  border-color: #de8325;
+  background: #fcb316
+}
+
+#content-tank .item-tank .content-tank .alarm.error {
+  display: block;
+  border-color: #c13c3c;
+  background: #ed4040
+}
+
+#content-tank .item-tank .content-tank .content-data-info {
+  display: inline-block;
+  margin-top: 55px;
+  position: relative
+}
+
+#content-tank .item-tank .content-tank .content-data-info .volume-capacity {
+  letter-spacing: -1px;
+  font-size: 15px
+}
+
+#content-tank .item-tank .content-tank .content-data-info .ullage-water {
+  font-size: 11px
+}
+
+#content-tank .item-tank .title {
+  line-height: 16px
+}
+
+#content-tank .item-tank .title small {
+  color: #728592;
+  font-size: 12px
+}
+
+#content-tank .item-tank.details .content-tank {
+  width: 220px;
+  height: 220px
+}
+
+#content-tank .item-tank.details .content-tank .content-grafic {
+  width: 196px;
+  height: 196px;
+  top: 10px;
+  margin-left: -98px
+}
+
+#content-tank .item-tank.details .content-tank .content-grafic:after {
+  width: 196px;
+  height: 196px;
+  top: -1px;
+  margin-left: -98px
+}
+
+#content-tank .item-tank.details .content-tank .content-data-info {
+  margin-top: 70px
+}
+
+#content-tank .item-tank.details .content-tank .content-data-info .volume-capacity {
+  font-size: 18px
+}
+
+#content-tank .item-tank.details .content-tank .alarm {
+  right: 20px;
+  top: 20px
+}
+
+/*************************************Fin Nivel Tanques********************************************************************************/
+
+@media (min-width:992px) {
+
+  .grid-container,
+  .site-footer {
+    display: none;
+    background-color: aqua;
+  }
+
+  .fondo {
+    display: inline-flex;
+    height: 100%;
+    width: 100%;
+  }
+
+  .f1 {
+    display: flex;
+    padding: 3px;
+    height: 50px;
+    width: 50px;
+  }
+
+  .formHeader {
+    /* La magia de FLEX */
+    display: none;
+
+  }
+
+  .logo {
+    display: inline;
+  }
+
+}
+
+@media (max-width:1800px) {
+  .img1 {
+    padding: 3%;
+    width: 200px;
+    height: 200px;
+  }
+
+  .img2 {
+    padding: 3%;
+    width: 200px;
+    height: 200px;
+  }
+
+  .img3 {
+    padding: 3%;
+    width: 200px;
+    height: 200px;
+  }
+
+  .img4 {
+    padding: 3%;
+    width: 170px;
+    height: 170px;
+  }
+}
+
+@media (max-width:800px) {
+  .img1 {
+    width: 180px;
+    height: 180px;
+  }
+
+  .img2 {
+    width: 180px;
+    height: 180px;
+  }
+
+  .img3 {
+    width: 180px;
+    height: 180px;
+  }
+
+  .img4 {
+    width: 160px;
+    height: 160px;
+    padding: 3%;
+  }
+}
+
+@media (max-width:500px) {
+  .img1 {
+    width: 170px;
+    height: 170px;
+  }
+
+  .img2 {
+    width: 170px;
+    height: 170px;
+  }
+
+  .img3 {
+    width: 170px;
+    height: 170px;
+  }
+
+  .img4 {
+    width: 140px;
+    height: 140px;
+  }
+
+}
+
+.site-footer {
+  background: #D3D3D3;
+  padding: 10px 15px;
+  text-align-last: center;
+}
+
+.c1 {
+  text-align: center;
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.c2{
+  text-align: center;
+  font-size: 17px;
+  font-style: italic;
+}
+
+.separador {
+  border-style: solid;
+  border-width: 1px;
+}
+
+.nom {
+  font-size: 25px;
+  font-style: italic;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.navbar-toggler {
+  background-color: black;
+}
+
+.bi-list {
+  color: blue;
+}
+
+.bi-arrow-clockwise {
+  color: blue;
+}
+
+.bi-arrow-left-circle {
+  color: blue;
+}
+
+.totales {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/*
+tr:nth-child(even) {
+  background-color: #f1f8ff;
+}*/
+
+table th:nth-child(1) {
+  text-align: left;
+}
+
+table th:nth-child(2) {
+  text-align: center;
+  font-size: 12px;
+}
+
+
+table th:nth-child(3) {
+  text-align: right;
+}
+table th:nth-child(4) {
+  text-align: right;
+}
+
+table td:nth-child(2) {
+  text-align: right !important; 
+}
+
+table td:nth-child(3) {
+  text-align: right;
+}
+
+table td:nth-child(4) {
+  text-align: right;
+}
+ /* End of carousel content stylings */
+
+        /* Slideshow stylings */
+        .slideshow {
+          height: 100%;
+          overflow: hidden;
+
+          /* To hide slides in x-direction */
+          position: relative;
+      }
+
+      /* Wrapper which wraps all the 
+         slideshow images stylings */
+      .slideshow-wrapper {
+          display: flex;
+
+          /* We give it width as 400% because 
+          we are making a 4 image carousel.
+          If you want to make for example, 
+          5 images carousel, then give width 
+          as 500%. */
+          width: 300%;
+          height: 100%;
+          position: relative;
+
+          /* Change the animation settings */
+          animation: slideshow 20s infinite;
+      }
+
+      /* Define width and height for images */
+      .slide {
+          width: 100%;
+          height: 100%;
+      }
+
+
+      /* @keyframes are used to provide 
+      animations We make these settings 
+      for 4 image carousel. Make 
+      modification accourding to your needs. */
+      @keyframes slideshow {
+          0% {
+              left: 0;
+          }
+
+          10% {
+              left: 0;
+          }
+
+          15% {
+              left: -100%;
+          }
+
+          25% {
+              left: -100%;
+          }
+
+          30% {
+              left: -200%;
+          }
+
+          40% {
+              left: -200%;
+          }
+
+          45% {
+              left: -200%;
+          }
+
+          55% {
+              left: -100%;
+          }
+
+          60% {
+              left: -100%;
+          }
+
+          70% {
+              left: -100%;
+          }
+
+          75% {
+              left: -100%;
+          }
+
+          85% {
+              left: -100%;
+          }
+
+          90% {
+              left: 0%;
+          }
+      }
+      .act{
+      
+        font-size: 13px;
+        
+      }
+      .litrocarga{
+        color: black;
+        font-size: 12px;
+        font-weight: bold;
+      }
+      .horacarga{
+        font-size: 10px;
+        color: black;
+      }
+      .ct{
+        color: black;
+        text-align: center;
+        font-size: 30px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+      }
+      .mr-2{
+       font-size: 12px;
+       align-items: center;
+
+      }
+      .graf{
+        font-weight: bold;
+        text-decoration: underline;
+        
+        
+      }
+      div.titulo{
+        text-align: center;
+        width: 250px;
+        height:200px;
+    
+        }
+      

@@ -1,0 +1,35 @@
+.table-responsive {
+    max-height: 400px; /* Altura máxima para el scroll vertical */
+    overflow-y: auto;
+}
+.table {
+    width: 100%;
+}
+.table thead th {
+    font-size: 0.9rem;
+}
+.table tbody td {
+    font-size: 0.8rem;
+}
+.table tbody tr:nth-child(odd) {
+    background-color: #f2f2f2;
+}
+.btn-custom {
+    margin-bottom: 10px;
+}
+.btn-group-custom {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.btn-delete {
+    color: #dc3545;
+    border-color: #dc3545;
+}
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+    }
+}

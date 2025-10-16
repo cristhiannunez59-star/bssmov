@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    width: 100%; /* Asegura que la etiqueta de texto ocupe el ancho restante */
+    border-bottom: 1px solid #ddd; /* Borde inferior para simular subrayado */
+}
+
+.item-group {
+    display: flex;
+    flex-direction: column; /* Alinea los elementos en columna */
+    margin-right: 10px; /* Espaciado entre los grupos de elementos */
+}
+
+.item-label {
+    /* Quitando la negrita y ajustando el tamaño de la fuente */
+    font-size: 14px;
+    white-space: nowrap; /* Evita el ajuste automático del texto */
+}
+
+.checkbox {
+    margin-right: 10px; /* Espaciado entre el checkbox y el texto */
+    font-size: 12px; /* Ajustando el tamaño de la fuente del checkbox */
+}
+
+/* Estilo para el texto Total en rojo */
+.item-label.total {
+    color: red;
+    font-size: 18px; /* Ajusta el tamaño de la fuente según sea necesario */
+}
+
+/* Estilo para el texto en gris */
+.item-label.gray {
+    color: gray;
+}
+
+ /* Estilos para el modal */
+ .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+  }
+
+  .modal-content {
+    background-color: #fefefe;
+    padding: 20px;
+    border-radius: 5px;
+  }
+
+  /* Estilos para el botón de cerrar */
+  .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  .small-font {
+    font-size: 12px; /* Puedes ajustar este valor según tus preferencias */
+}

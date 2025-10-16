@@ -1,0 +1,101 @@
+.small-text-table {
+    font-size: 0.9em; /* Ajusta este valor según tus necesidades */
+}
+
+/* Modal */
+.modal-dialog {
+    max-width: 100%;
+}
+
+.modal-content {
+    border-radius: 0.5rem;
+}
+
+.modal-header {
+    border-bottom: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+
+.modal-title {
+    font-size: 1.25rem;
+}
+
+.close {
+    font-size: 1.5rem;
+    color: #000;
+}
+
+/* Botón de búsqueda */
+#btnBuscar {
+    display: block;
+    width: 100%;
+}
+
+/* Tabla */
+.table {
+    margin-top: 1rem;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    text-align: left;
+    padding: 0.75rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.table thead th {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+
+.table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+.table .add-button i {
+    font-size: 1.5rem;
+    color: #007bff;
+}
+
+/* Hacer que el modal tenga un scroll vertical si es necesario */
+.table-responsive {
+    max-height: 400px; /* Ajusta este valor según tu necesidad */
+    overflow-y: auto;
+}
+
+/* Estilos de la tabla */
+.table {
+    margin-top: 1rem;
+    border-collapse: collapse;
+    font-size: 0.8rem; /* Ajusta el tamaño de la fuente de la tabla */
+}
+
+.table th, .table td {
+    text-align: left;
+    padding: 0.75rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.table thead th {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+
+.table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+.table .add-button i {
+    font-size: 1.5rem;
+    color: #007bff;
+}
